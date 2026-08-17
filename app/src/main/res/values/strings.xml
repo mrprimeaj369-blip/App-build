@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">EY Control Service</string>
+    <string name="accessibility_service_description">Lets the EY voice assistant (running locally on this device via Termux) read the screen and perform taps/typing on your behalf. All communication stays on this device (127.0.0.1) — nothing is sent over the network.</string>
+</resources>
